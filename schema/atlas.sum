@@ -1,0 +1,11 @@
+h1:mKzwcD22MBu8VAi//SmxUpv05QABYcc1C7ZgIHWjRBc=
+001_initial_schema.sql h1:fcxc3DD87RnQRa32TZNiCIOTpUwEkx+KcnPtvZRIGOk=
+002_register_user_function.sql h1:4NF91vCfjBkkt+4INRra2iJRGr3RFYmERK/DV2phpS8=
+003_verify_email_function.sql h1:vBwY0snsl4RWNQnxKO24W1+4njFnVWsnZGCyvqXe6iM=
+004_authenticate_user_function.sql h1:0MQq/108YMwIMGUBAdCUiF+0Z+0+BjNrF62cZfVNbCY=
+005_reset_password_function.sql h1:9IshUjoVMXTOHCqEm+5HE0rh5NZhfjcTMkYSpcEVD7g=
+006_user_profile_function.sql h1:XkPbmU0PcsmuQUWKEod5eSQs/8gFO/me8kVxWBV2KnE=
+007_change_user_email_function.sql h1:1wAhDVfN4fhJKS2/WnZeXUiVAaJbwKdtzayckerPxo8=
+008_delete_user_function.sql h1:KstF74/4HP2d/O2yQWh3q7FQU7kQBiLOOSWGiPbDEAo=
+009_jwt_function.sql h1:u4sTuABZ3/81mith0Yc5aaQFsDYxPTaO3MkqgtRXZkc=
+010_cleanup_function.sql h1:yd80iYsmMTBThX2zU1DgFcKj3qZLjH05qLags2fAaUU=
